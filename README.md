@@ -57,7 +57,7 @@ Each experiment folder contains the Python source code, a README with implementa
 1. Clone the repository:
 
    ```bash
-   git clone CHALKE-OM/CS2111-Laboratory-1-Advanced-Data-Structure-and-Algorithms.git
+   git clone Siddhi324 cs2111-Laboratory-1-AdvanceDatastructureAlgorithm.git
    ```
 
 2. Run the Python program (Python 3.8 or later):
@@ -82,4 +82,4 @@ This repository documents the practical implementation of key advanced data stru
 
 **Submitted by:** Siddhi Sadashiv Raut
 **Date:** 10/Decemner/2026
-**Repository:** 
+**Repository:** https://github.com/Siddhi324/cs2111-Laboratory-1-AdvanceDatastructureAlgorithm
